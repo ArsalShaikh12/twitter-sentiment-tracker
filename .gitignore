@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Data (keep only the demo CSV)
+data/raw/
+data/processed/
+!data/demo_tweets.csv
+
+# Trained models (regenerate with `train`)
+models/
+
+# Generated outputs (regenerate with `visualize`)
+outputs/
+
+# NLTK corpora downloaded at runtime
+nltk_data/
+
+# IDE / OS
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
